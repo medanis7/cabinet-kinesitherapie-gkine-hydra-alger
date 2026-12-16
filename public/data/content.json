@@ -1,0 +1,673 @@
+{
+  "meta": {
+    "projectName": "cabinet-kinesitherapie-gkine-hydra-alger",
+    "siteName": {
+      "fr": "Cabinet Gkiné",
+      "ar": "عيادة Gkiné"
+    },
+    "shortName": {
+      "fr": "Gkiné",
+      "ar": "Gkiné"
+    },
+    "subtitle": {
+      "fr": "Kinésithérapie & rééducation fonctionnelle",
+      "ar": "العلاج الطبيعي وإعادة التأهيل الوظيفي"
+    },
+    "logo": "images/client/logo.png",
+    "logoSquare": "images/client/profile.jpg",
+    "favicon": "images/client/favicon.png",
+    "defaultLang": "fr",
+    "langs": ["fr", "ar"],
+    "seoTitle": {
+      "fr": "Cabinet Gkiné — Kinésithérapie & rééducation fonctionnelle à Hydra, Alger",
+      "ar": "عيادة Gkiné — العلاج الطبيعي وإعادة التأهيل الوظيفي بحيدرة، الجزائر"
+    },
+    "seoDescription": {
+      "fr": "Cabinet de kinésithérapie et de rééducation fonctionnelle à Hydra, Alger. Prise en charge des adultes, enfants et nourrissons : sport, périnéale, drainage lymphatique, électrothérapie, post-opératoire, rhumatologie, traumatologie, neurologie, massage thérapeutique.",
+      "ar": "عيادة للعلاج الطبيعي وإعادة التأهيل الوظيفي في حيدرة، الجزائر. رعاية البالغين والأطفال والرضّع: الرياضة، العجان، التصريف اللمفاوي، العلاج الكهربائي، ما بعد الجراحة، الروماتيزم، الرضوض، الأعصاب والتدليك العلاجي."
+    },
+    "skipToContent": {
+      "fr": "Aller au contenu",
+      "ar": "الانتقال إلى المحتوى"
+    },
+    "menuLabel": {
+      "fr": "Ouvrir le menu",
+      "ar": "فتح القائمة"
+    },
+    "closeMenuLabel": {
+      "fr": "Fermer le menu",
+      "ar": "إغلاق القائمة"
+    },
+    "langLabel": {
+      "fr": "Choisir la langue",
+      "ar": "اختر اللغة"
+    }
+  },
+  "contact": {
+    "phones": [
+      {
+        "display": "+213 549 81 66 33",
+        "tel": "+213549816633",
+        "whatsapp": "213549816633",
+        "primary": true
+      },
+      {
+        "display": "+213 665 02 34 41",
+        "tel": "+213665023441",
+        "whatsapp": "213665023441",
+        "primary": false
+      }
+    ],
+    "email": "wissem-guel@hotmail.com",
+    "address": {
+      "full": "6 Rue Omar CHICHE, Hydra 16016, Alger, Algérie",
+      "fr": "6 Rue Omar CHICHE, Hydra 16016, Alger, Algérie",
+      "ar": "6 شارع عمر شيش، حيدرة 16016، الجزائر العاصمة، الجزائر"
+    },
+    "mapsEmbed": "https://www.google.com/maps?q=6%20Rue%20Omar%20Chiche%2C%20Hydra%2016016%2C%20Alger%2C%20Alg%C3%A9rie&output=embed",
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=6+Rue+Omar+Chiche%2C+Hydra+16016%2C+Alger%2C+Alg%C3%A9rie",
+    "directionsLink": "https://www.google.com/maps/dir/?api=1&destination=6+Rue+Omar+Chiche%2C+Hydra+16016%2C+Alger%2C+Alg%C3%A9rie",
+    "rating": {
+      "value": "4,4 / 5",
+      "source": "Dalil Atibaa",
+      "label": {
+        "fr": "Note mentionnée sur Dalil Atibaa",
+        "ar": "التقييم المذكور على دليل الأطباء"
+      }
+    }
+  },
+  "hours": {
+    "title": {
+      "fr": "Horaires d'ouverture",
+      "ar": "أوقات العمل"
+    },
+    "days": [
+      {
+        "key": "mon",
+        "day": { "fr": "Lundi", "ar": "الإثنين" },
+        "time": "08:00 – 17:00",
+        "closed": false
+      },
+      {
+        "key": "tue",
+        "day": { "fr": "Mardi", "ar": "الثلاثاء" },
+        "time": "08:00 – 17:00",
+        "closed": false
+      },
+      {
+        "key": "wed",
+        "day": { "fr": "Mercredi", "ar": "الأربعاء" },
+        "time": "08:00 – 17:00",
+        "closed": false
+      },
+      {
+        "key": "thu",
+        "day": { "fr": "Jeudi", "ar": "الخميس" },
+        "time": "08:00 – 17:00",
+        "closed": false
+      },
+      {
+        "key": "fri",
+        "day": { "fr": "Vendredi", "ar": "الجمعة" },
+        "time": { "fr": "Fermé", "ar": "مغلق" },
+        "closed": true
+      },
+      {
+        "key": "sat",
+        "day": { "fr": "Samedi", "ar": "السبت" },
+        "time": "08:00 – 12:00",
+        "closed": false
+      },
+      {
+        "key": "sun",
+        "day": { "fr": "Dimanche", "ar": "الأحد" },
+        "time": "08:00 – 17:00",
+        "closed": false
+      }
+    ]
+  },
+  "nav": [
+    { "href": "#specialites", "label": { "fr": "Spécialités", "ar": "التخصصات" } },
+    { "href": "#publics", "label": { "fr": "Pour qui ?", "ar": "لمن؟" } },
+    { "href": "#cabinet", "label": { "fr": "Le cabinet", "ar": "العيادة" } },
+    { "href": "#parcours", "label": { "fr": "Parcours de soins", "ar": "مسار العلاج" } },
+    { "href": "#galerie", "label": { "fr": "Galerie", "ar": "الصور" } },
+    { "href": "#faq", "label": { "fr": "Questions", "ar": "أسئلة" } }
+  ],
+  "common": {
+    "bookCta": { "fr": "Prendre rendez-vous", "ar": "احجز موعدك" },
+    "callCta": { "fr": "Appeler le cabinet", "ar": "اتصل بالعيادة" },
+    "whatsappCta": { "fr": "Écrire sur WhatsApp", "ar": "راسلنا على واتساب" },
+    "directionsCta": { "fr": "Itinéraire", "ar": "الاتجاهات" },
+    "illustrationTag": { "fr": "Illustration", "ar": "صورة توضيحية" },
+    "learnMore": { "fr": "En savoir plus", "ar": "المزيد" },
+    "phoneLabel": { "fr": "Téléphone", "ar": "الهاتف" },
+    "emailLabel": { "fr": "E-mail", "ar": "البريد الإلكتروني" },
+    "addressLabel": { "fr": "Adresse", "ar": "العنوان" },
+    "hoursLabel": { "fr": "Horaires", "ar": "أوقات العمل" }
+  },
+  "hero": {
+    "badge": {
+      "fr": "Cabinet de kinésithérapie & rééducation fonctionnelle · Hydra, Alger",
+      "ar": "عيادة العلاج الطبيعي وإعادة التأهيل الوظيفي · حيدرة، الجزائر"
+    },
+    "titleTop": {
+      "fr": "Retrouvez votre mouvement,",
+      "ar": "استعد حركتك،"
+    },
+    "titleAccent": {
+      "fr": "en toute confiance.",
+      "ar": "بثقة واطمئنان."
+    },
+    "subtitle": {
+      "fr": "Prise en charge personnalisée des adultes, des enfants et des nourrissons à Hydra. Bilan complet, séances adaptées et suivi attentif à chaque étape de votre récupération.",
+      "ar": "رعاية شخصية للبالغين والأطفال والرضّع في حيدرة. تقييم شامل، جلسات مكيّفة ومتابعة دقيقة في كل مرحلة من مراحل تعافيك."
+    },
+    "secondaryCta": {
+      "fr": "Voir les spécialités",
+      "ar": "اكتشف التخصصات"
+    },
+    "image": "images/stock/manual-therapy.jpg",
+    "imageAlt": {
+      "fr": "Illustration : thérapie manuelle de la nuque et des épaules",
+      "ar": "صورة توضيحية: علاج يدوي للرقبة والكتفين"
+    },
+    "ratingCard": {
+      "value": "4,4 / 5",
+      "label": { "fr": "Note sur Dalil Atibaa", "ar": "التقييم على دليل الأطباء" }
+    },
+    "audienceCard": {
+      "title": { "fr": "Adultes · Enfants · Nourrissons", "ar": "البالغون · الأطفال · الرضّع" },
+      "text": { "fr": "Une prise en charge adaptée à chaque âge", "ar": "رعاية مكيّفة مع كل فئة عمرية" }
+    },
+    "stats": [
+      {
+        "value": "10",
+        "label": { "fr": "spécialités de rééducation", "ar": "تخصصات في إعادة التأهيل" }
+      },
+      {
+        "value": "3",
+        "label": { "fr": "publics accompagnés : adultes, enfants, nourrissons", "ar": "فئات مواكَبة: البالغون، الأطفال، الرضّع" }
+      },
+      {
+        "value": "4,4/5",
+        "label": { "fr": "note mentionnée sur Dalil Atibaa", "ar": "التقييم المذكور على دليل الأطباء" }
+      }
+    ]
+  },
+  "highlights": [
+    {
+      "icon": "calendar",
+      "title": { "fr": "Prise en charge personnalisée", "ar": "رعاية شخصية" },
+      "text": { "fr": "Un bilan initial et un programme adaptés à votre situation.", "ar": "تقييم أولي وبرنامج مكيّف مع حالتك." }
+    },
+    {
+      "icon": "users",
+      "title": { "fr": "Tous les âges", "ar": "جميع الأعمار" },
+      "text": { "fr": "Adultes, enfants et nourrissons accompagnés avec douceur.", "ar": "البالغون والأطفال والرضّع برعاية لطيفة." }
+    },
+    {
+      "icon": "pin",
+      "title": { "fr": "Au cœur de Hydra", "ar": "في قلب حيدرة" },
+      "text": { "fr": "6 rue Omar Chiche, Hydra 16016, Alger.", "ar": "6 شارع عمر شيش، حيدرة 16016، الجزائر." }
+    },
+    {
+      "icon": "heart",
+      "title": { "fr": "Écoute & confiance", "ar": "إنصات وثقة" },
+      "text": { "fr": "Des explications claires et un suivi attentif à chaque séance.", "ar": "شروحات واضحة ومتابعة دقيقة في كل جلسة." }
+    }
+  ],
+  "specialties": {
+    "eyebrow": { "fr": "Nos spécialités", "ar": "تخصصاتنا" },
+    "title": {
+      "fr": "Une prise en charge complète, du bilan à la reprise",
+      "ar": "رعاية شاملة، من التقييم إلى استعادة النشاط"
+    },
+    "intro": {
+      "fr": "Le cabinet couvre les principales pathologies et besoins de rééducation, pour les adultes comme pour les plus jeunes. Chaque programme est construit après un bilan kinésithérapique précis.",
+      "ar": "تغطي العيادة أهم الحالات واحتياجات إعادة التأهيل، للبالغين وللصغار على حد سواء. يُبنى كل برنامج بعد تقييم دقيق للقدرات الحركية."
+    },
+    "items": [
+      {
+        "id": "sport",
+        "icon": "sport",
+        "title": { "fr": "Kinésithérapie du sport", "ar": "إعادة التأهيل الرياضي" },
+        "summary": {
+          "fr": "Récupération après blessure et retour progressif à l'activité sportive : entorses, tendinites, lésions musculaires, instabilité articulaire.",
+          "ar": "التعافي بعد الإصابة والعودة التدريجية إلى النشاط الرياضي: الالتواءات، التهاب الأوتار، الإصابات العضلية وعدم استقرار المفاصل."
+        },
+        "points": [
+          { "fr": "Bilan de la lésion et objectifs de reprise", "ar": "تقييم الإصابة وتحديد أهداف العودة" },
+          { "fr": "Renforcement musculaire et proprioception", "ar": "تقوية عضلية وتمارين التوازن الحسي الحركي" },
+          { "fr": "Retour au sport encadré et progressif", "ar": "عودة تدريجية ومؤطرة إلى الرياضة" }
+        ]
+      },
+      {
+        "id": "pelvic",
+        "icon": "sprout",
+        "title": { "fr": "Rééducation périnéale & hypopressive", "ar": "إعادة تأهيل العجان والتمارين الهيبوبريسية" },
+        "summary": {
+          "fr": "Urogynécologie : rééducation du périnée, accompagnement post-partum, fuites urinaires et douleurs pelviennes, avec des exercices hypopressifs adaptés.",
+          "ar": "طب المسالك النسائية: إعادة تأهيل عضلات العجان، مواكبة ما بعد الولادة، تسرب البول وآلام الحوض، بتمارين هيبوبريسية مكيّفة."
+        },
+        "points": [
+          { "fr": "Gymnastique hypopressive et respiration", "ar": "تمارين هيبوبريسية وتنفس" },
+          { "fr": "Rééducation manuelle et active du périnée", "ar": "إعادة تأهيل يدوية ونشطة للعجان" },
+          { "fr": "Accompagnement respectueux du post-partum", "ar": "مواكبة محترمة لفترة ما بعد الولادة" }
+        ]
+      },
+      {
+        "id": "lymph",
+        "icon": "droplet",
+        "title": { "fr": "Drainage lymphatique manuel", "ar": "التصريف اللمفاوي اليدوي" },
+        "summary": {
+          "fr": "Massage doux et rythmé qui favorise la circulation lymphatique et aide à réduire les œdèmes et les tensions.",
+          "ar": "تدليك ناعم ومنتظم يعزز الدورة اللمفاوية ويساعد على تقليل الوذمات والتوترات."
+        },
+        "points": [
+          { "fr": "Œdèmes des membres et suites de chirurgie", "ar": "وذمات الأطراف وما بعد الجراحة" },
+          { "fr": "Technique manuelle douce et progressive", "ar": "تقنية يدوية ناعمة وتدريجية" },
+          { "fr": "Confort et sensation de légèreté", "ar": "راحة وإحساس بالخفة" }
+        ]
+      },
+      {
+        "id": "electro",
+        "icon": "zap",
+        "title": { "fr": "Électrothérapie", "ar": "العلاج الكهربائي" },
+        "summary": {
+          "fr": "Utilisation de courants thérapeutiques pour soulager la douleur, décontracter les muscles et stimuler la récupération.",
+          "ar": "استخدام تيارات علاجية لتخفيف الألم، إرخاء العضلات وتحفيز التعافي."
+        },
+        "points": [
+          { "fr": "Effet antalgique et décontracturant", "ar": "تأثير مسكّن للألم ومسترخٍ للعضلات" },
+          { "fr": "Stimulation musculaire ciblée", "ar": "تحفيز عضلي موجّه" },
+          { "fr": "En complément des exercices et de la thérapie manuelle", "ar": "مكمّل للتمارين والعلاج اليدوي" }
+        ]
+      },
+      {
+        "id": "postop",
+        "icon": "ribbon",
+        "title": { "fr": "Rééducation post-opératoire & cancer du sein", "ar": "إعادة التأهيل بعد الجراحة وسرطان الثدي" },
+        "summary": {
+          "fr": "Reprise fonctionnelle après chirurgie orthopédique ou mammaire, avec une prise en charge douce, progressive et adaptée à chaque protocole.",
+          "ar": "استعادة الوظائف الحركية بعد جراحة العظام أو جراحة الثدي، برعاية ناعمة وتدريجية تتلاءم مع كل بروتوكول علاجي."
+        },
+        "points": [
+          { "fr": "Soin des cicatrices et récupération de la mobilité", "ar": "العناية بالندوب واستعادة المرونة الحركية" },
+          { "fr": "Drainage et prévention des raideurs", "ar": "تصريف لمفاوي والوقاية من التيبس" },
+          { "fr": "Retour progressif à l'autonomie", "ar": "عودة تدريجية إلى الاستقلالية" }
+        ]
+      },
+      {
+        "id": "rheum",
+        "icon": "activity",
+        "title": { "fr": "Rhumatologie", "ar": "الروماتيزم" },
+        "summary": {
+          "fr": "Arthrose, lombalgies, cervicalgies, tendinites : soulager la douleur et préserver la mobilité articulaire au quotidien.",
+          "ar": "الفصال العظمي، آلام الظهر والرقبة، التهاب الأوتار: تخفيف الألم والحفاظ على مرونة المفاصل يومياً."
+        },
+        "points": [
+          { "fr": "Mobilisations et renforcement adaptés", "ar": "تحريك وتقوية مكيّفان مع الحالة" },
+          { "fr": "Conseils de posture et d'hygiène de vie", "ar": "نصائح حول الوضعية ونمط الحياة" },
+          { "fr": "Prévention des récidives", "ar": "الوقاية من تكرار الأعراض" }
+        ]
+      },
+      {
+        "id": "trauma",
+        "icon": "bandage",
+        "title": { "fr": "Traumatologie", "ar": "الرضوض والإصابات" },
+        "summary": {
+          "fr": "Entorses, fractures, luxations, suites de plâtre ou d'immobilisation : récupérer l'amplitude, la force et la confiance.",
+          "ar": "الالتواءات، الكسور، الخلع، ما بعد الجبس أو التثبيت: استعادة المدى الحركي والقوة والثقة."
+        },
+        "points": [
+          { "fr": "Rééducation après immobilisation", "ar": "إعادة التأهيل بعد التثبيت" },
+          { "fr": "Travail de la proprioception", "ar": "تمارين التوازن الحسي الحركي" },
+          { "fr": "Reprise sécurisée des gestes du quotidien", "ar": "عودة آمنة إلى الحركات اليومية" }
+        ]
+      },
+      {
+        "id": "neuro",
+        "icon": "neuro",
+        "title": { "fr": "Neurologie", "ar": "الأعصاب" },
+        "summary": {
+          "fr": "Accompagnement des suites d'AVC, paralysies, troubles de l'équilibre et maladies neurologiques, pour préserver l'autonomie.",
+          "ar": "مواكبة ما بعد الجلطات الدماغية، الشلل، اضطرابات التوازن والأمراض العصبية، للحفاظ على الاستقلالية."
+        },
+        "points": [
+          { "fr": "Rééducation motrice et coordination", "ar": "إعادة تأهيل حركي وتناسق" },
+          { "fr": "Travail de l'équilibre et de la marche", "ar": "تمارين التوازن والمشي" },
+          { "fr": "Maintien de l'autonomie au quotidien", "ar": "الحفاظ على الاستقلالية اليومية" }
+        ]
+      },
+      {
+        "id": "child",
+        "icon": "child",
+        "title": { "fr": "Pathologie infantile", "ar": "أمراض الأطفال وإعادة تأهيل الرضّع" },
+        "summary": {
+          "fr": "Nourrissons et enfants : torticolis, plagiocéphalie, retard psychomoteur, troubles de la posture ou suites de traumatismes.",
+          "ar": "الرضّع والأطفال: الصعر، تسطح الرأس، تأخر النمو الحركي، اضطرابات الوضعية أو ما بعد الإصابات."
+        },
+        "points": [
+          { "fr": "Approche douce, ludique et rassurante", "ar": "مقاربة ناعمة، مرحّة ومطمئنة" },
+          { "fr": "Conseils pratiques aux parents", "ar": "نصائح عملية للوالدين" },
+          { "fr": "Suivi régulier de l'évolution", "ar": "متابعة منتظمة للتطور" }
+        ]
+      },
+      {
+        "id": "massage",
+        "icon": "steam",
+        "title": { "fr": "Massage thérapeutique & rééducation", "ar": "التدليك العلاجي وإعادة التأهيل" },
+        "summary": {
+          "fr": "Massage manuel thérapeutique et programme de rééducation générale pour retrouver souplesse, mobilité et bien-être.",
+          "ar": "تدليك يدوي علاجي وبرنامج لإعادة التأهيل العام لاستعادة المرونة والحركة والراحة."
+        },
+        "points": [
+          { "fr": "Massage décontracturant et circulatoire", "ar": "تدليك مرخٍّ ومنشّط للدورة الدموية" },
+          { "fr": "Programme d'exercices personnalisé", "ar": "برنامج تمارين شخصي" },
+          { "fr": "Conseils à domicile pour prolonger les progrès", "ar": "نصائح منزلية لمواصلة التقدم" }
+        ]
+      }
+    ]
+  },
+  "audiences": {
+    "eyebrow": { "fr": "Pour qui ?", "ar": "لمن؟" },
+    "title": { "fr": "Un accompagnement adapté à chaque âge", "ar": "مواكبة مكيّفة مع كل فئة عمرية" },
+    "intro": {
+      "fr": "Que la gêne concerne un geste sportif, une douleur installée ou le développement d'un enfant, la prise en charge s'ajuste à la personne et à son rythme.",
+      "ar": "سواء تعلق الأمر بحركة رياضية، بألم مزمن أو بنمو طفل، تتلاءم الرعاية مع الشخص ووتيرته."
+    },
+    "items": [
+      {
+        "id": "adultes",
+        "icon": "users",
+        "title": { "fr": "Adultes", "ar": "البالغون" },
+        "summary": {
+          "fr": "Douleurs chroniques, blessures sportives, suites de chirurgie ou de traumatisme : un accompagnement pour retrouver vos gestes du quotidien et votre activité.",
+          "ar": "الآلام المزمنة، الإصابات الرياضية، ما بعد الجراحة أو الرضوض: مواكبة لاستعادة حركاتك اليومية ونشاطك."
+        },
+        "tags": [
+          { "fr": "Lombalgies & cervicalgies", "ar": "آلام الظهر والرقبة" },
+          { "fr": "Sport & traumatologie", "ar": "الرياضة والرضوض" },
+          { "fr": "Post-opératoire", "ar": "ما بعد الجراحة" }
+        ]
+      },
+      {
+        "id": "enfants",
+        "icon": "smile",
+        "title": { "fr": "Enfants", "ar": "الأطفال" },
+        "summary": {
+          "fr": "Troubles de la posture, retard psychomoteur, suites de traumatismes ou de croissance : des séances adaptées à l'âge et au rythme de l'enfant.",
+          "ar": "اضطرابات الوضعية، تأخر النمو الحركي، ما بعد الرضوض أو مشاكل النمو: جلسات مكيّفة مع عمر الطفل ووتيرته."
+        },
+        "tags": [
+          { "fr": "Posture & croissance", "ar": "الوضعية والنمو" },
+          { "fr": "Psychomotricité", "ar": "النمو الحركي" },
+          { "fr": "Suites de traumatismes", "ar": "ما بعد الرضوض" }
+        ]
+      },
+      {
+        "id": "nourrissons",
+        "icon": "heart",
+        "title": { "fr": "Nourrissons", "ar": "الرضّع" },
+        "summary": {
+          "fr": "Torticolis, plagiocéphalie, accompagnement du développement moteur : une prise en charge tout en douceur, en lien avec les parents.",
+          "ar": "الصعر، تسطح الرأس، مواكبة النمو الحركي: رعاية ناعمة جداً وبالتنسيق مع الوالدين."
+        },
+        "tags": [
+          { "fr": "Torticolis & plagiocéphalie", "ar": "الصعر وتشوه الرأس" },
+          { "fr": "Motricité libre", "ar": "الحركة الحرة" },
+          { "fr": "Conseils aux parents", "ar": "نصائح للوالدين" }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": { "fr": "Le cabinet", "ar": "العيادة" },
+    "title": {
+      "fr": "Une approche humaine, centrée sur votre corps et vos objectifs",
+      "ar": "نهج إنساني، محوره جسمك وأهدافك"
+    },
+    "p1": {
+      "fr": "Au Cabinet Gkiné, chaque patient bénéficie d'un bilan précis et d'un programme de soins personnalisé. Mme Wissam Guellai, kinésithérapeute, vous accueille à Hydra dans un cadre calme et adapté, pour les adultes comme pour les enfants et les nourrissons.",
+      "ar": "في عيادة Gkiné، يستفيد كل مريض من تقييم دقيق وبرنامج علاجي شخصي. تستقبلكم الأخصائية وسام قلاي، أخصائية العلاج الطبيعي، في حيدرة داخل فضاء هادئ ومهيّأ، للبالغين وللأطفال والرضّع."
+    },
+    "p2": {
+      "fr": "Du soulagement de la douleur à la reprise du sport ou des gestes du quotidien, l'objectif reste le même : vous aider à retrouver autonomie et confort, à votre rythme.",
+      "ar": "من تخفيف الألم إلى استعادة النشاط الرياضي أو الحركات اليومية، يبقى الهدف واحداً: مساعدتك على استعادة استقلاليتك وراحتك، وبالوتيرة التي تناسبك."
+    },
+    "bullets": [
+      { "fr": "Bilan initial et objectifs clairs dès la première séance", "ar": "تقييم أولي وأهداف واضحة منذ الجلسة الأولى" },
+      { "fr": "Techniques manuelles, exercices thérapeutiques et conseils à domicile", "ar": "تقنيات يدوية، تمارين علاجية ونصائح للمنزل" },
+      { "fr": "Prise en charge des adultes, des enfants et des nourrissons", "ar": "رعاية البالغين والأطفال والرضّع" },
+      { "fr": "Cabinet facilement accessible à Hydra", "ar": "عيادة يسهل الوصول إليها في حيدرة" }
+    ],
+    "image": "images/stock/treatment-room.jpg",
+    "imageAlt": {
+      "fr": "Illustration : salle de soins lumineuse et calme",
+      "ar": "صورة توضيحية: غرفة علاج مضيئة وهادئة"
+    },
+    "imageNote": {
+      "fr": "Photo d'illustration, non contractuelle : elle sera remplacée par les photos réelles du cabinet.",
+      "ar": "صورة توضيحية غير تعاقدية: ستُستبدل بصور العيادة الحقيقية."
+    },
+    "practitioner": {
+      "name": "Mme Wissam Guellai",
+      "nameNote": { "fr": "Guellai épouse Laroubi", "ar": "قلاي زوجة لاروبي" },
+      "role": {
+        "fr": "Kinésithérapeute · Cabinet Gkiné",
+        "ar": "أخصائية العلاج الطبيعي · عيادة Gkiné"
+      }
+    }
+  },
+  "process": {
+    "eyebrow": { "fr": "Votre parcours", "ar": "مسارك" },
+    "title": { "fr": "Simple, clair et à votre rythme", "ar": "بسيط، واضح وبوتيرتك" },
+    "intro": {
+      "fr": "Du premier appel au suivi entre les séances, chaque étape est expliquée pour que vous sachiez où vous allez.",
+      "ar": "من الاتصال الأول إلى المتابعة بين الجلسات، كل مرحلة مشروحة بوضوح لتعرف إلى أين تتجه."
+    },
+    "steps": [
+      {
+        "number": "01",
+        "icon": "phone",
+        "title": { "fr": "Prenez rendez-vous", "ar": "احجز موعدك" },
+        "text": {
+          "fr": "Par téléphone, WhatsApp ou via le formulaire, indiquez-nous le motif de votre consultation et vos disponibilités.",
+          "ar": "عبر الهاتف أو واتساب أو النموذج، أخبرنا بسباب الاستشارة والأوقات التي تناسبك."
+        }
+      },
+      {
+        "number": "02",
+        "icon": "clipboard",
+        "title": { "fr": "Bilan personnalisé", "ar": "تقييم شخصي" },
+        "text": {
+          "fr": "Lors de la première séance, le kinésithérapeute évalue vos douleurs, vos antécédents et vos objectifs.",
+          "ar": "في الجلسة الأولى، تقيّم الأخصائية آلامك وتاريخك الصحي وأهدافك."
+        }
+      },
+      {
+        "number": "03",
+        "icon": "sparkle",
+        "title": { "fr": "Séances adaptées", "ar": "جلسات مكيّفة" },
+        "text": {
+          "fr": "Thérapie manuelle, exercices, électrothérapie : un programme construit pour vous, ajusté au fil des progrès.",
+          "ar": "علاج يدوي، تمارين، علاج كهربائي: برنامج مبني لك ويُعدّل مع تقدمك."
+        }
+      },
+      {
+        "number": "04",
+        "icon": "home",
+        "title": { "fr": "Suivi et autonomie", "ar": "متابعة واستقلالية" },
+        "text": {
+          "fr": "Des conseils pratiques et des exercices à la maison pour prolonger les progrès entre les séances.",
+          "ar": "نصائح عملية وتمارين منزلية لمواصلة التقدم بين الجلسات."
+        }
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": { "fr": "En images", "ar": "في صور" },
+    "title": { "fr": "Le cabinet et les soins en images", "ar": "العيادة والعلاج في صور" },
+    "intro": {
+      "fr": "Quelques visuels pour illustrer les soins proposés et l'esprit du cabinet.",
+      "ar": "بعض الصور لتوضيح العلاجات المقترحة وروح العيادة."
+    },
+    "note": {
+      "fr": "Visuels d'illustration (photos non contractuelles) : ils seront remplacés par les photos authentiques du cabinet.",
+      "ar": "صور توضيحية (غير تعاقدية): ستُستبدل بالصور الحقيقية للعيادة."
+    },
+    "items": [
+      {
+        "image": "images/stock/manual-therapy.jpg",
+        "title": { "fr": "Thérapie manuelle", "ar": "العلاج اليدوي" },
+        "caption": { "fr": "Travail manuel sur la nuque et les épaules", "ar": "عمل يدوي على الرقبة والكتفين" }
+      },
+      {
+        "image": "images/stock/rehab-gym.jpg",
+        "title": { "fr": "Rééducation & renforcement", "ar": "إعادة التأهيل والتقوية" },
+        "caption": { "fr": "Espace dédié aux exercices thérapeutiques", "ar": "فضاء مخصص للتمارين العلاجية" }
+      },
+      {
+        "image": "images/stock/orthopedic.jpg",
+        "title": { "fr": "Traumatologie & orthopédie", "ar": "الرضوض وتقويم العظام" },
+        "caption": { "fr": "Rééducation après immobilisation ou blessure", "ar": "إعادة التأهيل بعد التثبيت أو الإصابة" }
+      },
+      {
+        "image": "images/stock/massage.jpg",
+        "title": { "fr": "Massage thérapeutique", "ar": "التدليك العلاجي" },
+        "caption": { "fr": "Travail des tensions musculaires et drainage", "ar": "عمل على التوترات العضلية والتصريف" }
+      },
+      {
+        "image": "images/stock/sport-rehab.jpg",
+        "title": { "fr": "Sport & mobilité", "ar": "الرياضة والحركة" },
+        "caption": { "fr": "Étirements et retour progressif à l'activité", "ar": "تمددات وعودة تدريجية إلى النشاط" }
+      },
+      {
+        "image": "images/stock/neuro.jpg",
+        "title": { "fr": "Approche neurologique", "ar": "المقاربة العصبية" },
+        "caption": { "fr": "Rééducation motrice et travail de l'équilibre", "ar": "إعادة تأهيل حركي وتمارين التوازن" }
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": { "fr": "Questions fréquentes", "ar": "أسئلة شائعة" },
+    "title": { "fr": "Vous vous demandez peut-être…", "ar": "ربما تتساءل..." },
+    "intro": {
+      "fr": "Les réponses aux questions les plus courantes avant une première visite.",
+      "ar": "أجوبة عن أكثر الأسئلة شيوعاً قبل الزيارة الأولى."
+    },
+    "items": [
+      {
+        "q": { "fr": "Comment prendre rendez-vous ?", "ar": "كيف أحجز موعداً؟" },
+        "a": {
+          "fr": "Appelez le +213 549 81 66 33 ou le +213 665 02 34 41, ou envoyez un message WhatsApp. Vous pouvez aussi préparer votre demande avec le formulaire de rendez-vous ci-dessous.",
+          "ar": "اتصل على \u2066+213 549 81 66 33\u2069 أو \u2066+213 665 02 34 41\u2069، أو أرسل رسالة واتساب. يمكنك أيضاً تجهيز طلبك عبر نموذج الحجز أدناه."
+        }
+      },
+      {
+        "q": { "fr": "Faut-il une ordonnance ?", "ar": "هل أحتاج إلى وصفة طبية؟" },
+        "a": {
+          "fr": "Une ordonnance médicale est généralement demandée pour les séances de kinésithérapie. Apportez-la à votre première consultation et contactez le cabinet en cas de doute.",
+          "ar": "تُطلب عادةً وصفة طبية لجلسات العلاج الطبيعي. أحضرها معك إلى الاستشارة الأولى وتواصل مع العيادة في حال الشك."
+        }
+      },
+      {
+        "q": { "fr": "Quels sont les horaires d'ouverture ?", "ar": "ما هي أوقات العمل؟" },
+        "a": {
+          "fr": "Le cabinet est ouvert du lundi au jeudi de 08h00 à 17h00, fermé le vendredi, le samedi de 08h00 à 12h00 et le dimanche de 08h00 à 17h00.",
+          "ar": "العيادة مفتوحة من الإثنين إلى الخميس من 08:00 إلى 17:00، مغلقة يوم الجمعة، والسبت من 08:00 إلى 12:00، والأحد من 08:00 إلى 17:00."
+        }
+      },
+      {
+        "q": { "fr": "Où se situe le cabinet ?", "ar": "أين تقع العيادة؟" },
+        "a": {
+          "fr": "Au 6 rue Omar Chiche, Hydra 16016, Alger. Un lien d'itinéraire est disponible dans la section contact.",
+          "ar": "في 6 شارع عمر شيش، حيدرة 16016، الجزائر العاصمة. رابط الاتجاهات متوفر في قسم التواصل."
+        }
+      },
+      {
+        "q": { "fr": "Qui est pris en charge au cabinet ?", "ar": "من تستقبل العيادة؟" },
+        "a": {
+          "fr": "Les adultes, les enfants et les nourrissons, selon les spécialités du cabinet : sport, périnéale, drainage, électrothérapie, post-opératoire, rhumatologie, traumatologie, neurologie, pathologie infantile et massage thérapeutique.",
+          "ar": "البالغون والأطفال والرضّع، حسب تخصصات العيادة: الرياضة، العجان، التصريف اللمفاوي، العلاج الكهربائي، ما بعد الجراحة، الروماتيزم، الرضوض، الأعصاب، أمراض الأطفال والتدليك العلاجي."
+        }
+      },
+      {
+        "q": { "fr": "Comment se déroule la première séance ?", "ar": "كيف تسير الجلسة الأولى؟" },
+        "a": {
+          "fr": "La première séance est consacrée au bilan : écoute de votre motif, examen kinésithérapique et définition des objectifs. La durée et le rythme des séances sont ensuite fixés avec vous.",
+          "ar": "تُخصص الجلسة الأولى للتقييم: الإنصات لسبب الزيارة، الفحص الحركي وتحديد الأهداف. بعد ذلك تُحدَّد مدة الجلسات ووتيرتها معك."
+        }
+      }
+    ]
+  },
+  "booking": {
+    "eyebrow": { "fr": "Rendez-vous", "ar": "الموعد" },
+    "title": { "fr": "Prendre rendez-vous", "ar": "احجز موعدك" },
+    "intro": {
+      "fr": "Remplissez le formulaire : votre demande est préparée en message prêt à envoyer sur WhatsApp ou par e-mail. Vous pouvez aussi nous appeler directement.",
+      "ar": "املأ النموذج: سيتم تجهيز طلبك في رسالة جاهزة للإرسال عبر واتساب أو البريد الإلكتروني. يمكنك أيضاً الاتصال بنا مباشرة."
+    },
+    "form": {
+      "nameLabel": { "fr": "Nom et prénom", "ar": "الاسم واللقب" },
+      "namePlaceholder": { "fr": "Ex. Amina Benali", "ar": "مثال: أمينة بن علي" },
+      "phoneLabel": { "fr": "Téléphone", "ar": "رقم الهاتف" },
+      "phonePlaceholder": { "fr": "Ex. 0550 00 00 00", "ar": "مثال: 0550 00 00 00" },
+      "serviceLabel": { "fr": "Motif de consultation", "ar": "سبب الاستشارة" },
+      "servicePlaceholder": { "fr": "Choisir une spécialité", "ar": "اختر التخصص" },
+      "dayLabel": { "fr": "Jour / créneau souhaité (facultatif)", "ar": "اليوم / الوقت المفضل (اختياري)" },
+      "dayPlaceholder": { "fr": "Ex. Mardi matin", "ar": "مثال: الثلاثاء صباحاً" },
+      "messageLabel": { "fr": "Précisions (facultatif)", "ar": "تفاصيل إضافية (اختياري)" },
+      "messagePlaceholder": { "fr": "Décrivez brièvement votre gêne ou votre demande…", "ar": "صف باختصار ما تشعر به أو طلبك..." },
+      "requiredHint": { "fr": "Champs obligatoires : nom, téléphone et motif de consultation.", "ar": "الحقول الإلزامية: الاسم، الهاتف وسبب الاستشارة." },
+      "submitWhatsapp": { "fr": "Envoyer sur WhatsApp", "ar": "الإرسال عبر واتساب" },
+      "submitEmail": { "fr": "Envoyer par e-mail", "ar": "الإرسال عبر البريد" },
+      "errorRequired": { "fr": "Merci de renseigner votre nom, votre téléphone et le motif de consultation.", "ar": "يرجى إدخال الاسم ورقم الهاتف وسبب الاستشارة." },
+      "successWhatsapp": { "fr": "WhatsApp s'ouvre avec votre message prêt à envoyer.", "ar": "سيُفتح واتساب مع رسالتك جاهزة للإرسال." },
+      "successEmail": { "fr": "Votre logiciel de messagerie s'ouvre avec votre message.", "ar": "سيُفتح برنامج البريد لديك مع رسالتك." }
+    },
+    "templates": {
+      "fr": "Bonjour, je souhaite prendre rendez-vous au Cabinet Gkiné.\nNom : {name}\nTéléphone : {phone}\nMotif : {service}\nCréneau souhaité : {day}\nPrécisions : {message}",
+      "ar": "مرحباً، أرغب في حجز موعد في عيادة Gkiné.\nالاسم: {name}\nالهاتف: {phone}\nسبب الاستشارة: {service}\nالوقت المفضل: {day}\nتفاصيل: {message}"
+    },
+    "emailSubject": {
+      "fr": "Demande de rendez-vous — Cabinet Gkiné",
+      "ar": "طلب موعد — عيادة Gkiné"
+    },
+    "emptyField": {
+      "fr": "—",
+      "ar": "—"
+    },
+    "direct": {
+      "title": { "fr": "Vous préférez appeler ?", "ar": "تفضل الاتصال؟" },
+      "text": {
+        "fr": "Le cabinet vous répond directement par téléphone ou WhatsApp, aux horaires d'ouverture.",
+        "ar": "تجيبكم العيادة مباشرة عبر الهاتف أو واتساب، خلال أوقات العمل."
+      },
+      "callNow": { "fr": "Appeler maintenant", "ar": "اتصل الآن" }
+    },
+    "mapTitle": { "fr": "Localisation du cabinet à Hydra", "ar": "موقع العيادة في حيدرة" }
+  },
+  "footer": {
+    "about": {
+      "fr": "Cabinet de kinésithérapie et de rééducation fonctionnelle à Hydra, Alger. Prise en charge des adultes, enfants et nourrissons.",
+      "ar": "عيادة للعلاج الطبيعي وإعادة التأهيل الوظيفي في حيدرة، الجزائر. رعاية البالغين والأطفال والرضّع."
+    },
+    "navTitle": { "fr": "Navigation", "ar": "التنقل" },
+    "contactTitle": { "fr": "Contact", "ar": "التواصل" },
+    "hoursTitle": { "fr": "Horaires", "ar": "أوقات العمل" },
+    "disclaimer": {
+      "fr": "Photos d'illustration non contractuelles. Les informations présentées ne remplacent pas un avis médical.",
+      "ar": "الصور توضيحية وغير تعاقدية. المعلومات المعروضة لا تغني عن الاستشارة الطبية."
+    },
+    "rights": {
+      "fr": "Cabinet Gkiné. Tous droits réservés.",
+      "ar": "عيادة Gkiné. جميع الحقوق محفوظة."
+    },
+    "credit": {
+      "fr": "Maquette de présentation",
+      "ar": "نموذج تعريفي"
+    }
+  }
+}

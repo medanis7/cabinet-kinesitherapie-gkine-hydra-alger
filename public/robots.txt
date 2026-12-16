@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Cabinet de kinésithérapie et de rééducation fonctionnelle Gkiné — Hydra, Alger
+# Preview: https://cabinet-kinesitherapie-gkine-hydra-alger.pages.dev/

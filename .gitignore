@@ -1,0 +1,18 @@
+# Secrets & local automation
+telegram-bridge.ps1
+.env
+.env.*
+*.local
+
+# Dependencies & tooling
+node_modules/
+.wrangler/
+.wrangler*/
+.vscode/
+.idea/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
