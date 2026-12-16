@@ -72,10 +72,10 @@
 facebook_url:
 instagram_url:
 linkedin_url:
-phone_whatsapp:
+phone_whatsapp: +213 549 81 66 33
 ```
 
-- `facebook_url`: blank — brief names the Facebook page without a URL; not verifiable.
+- `facebook_url`: blank — brief names the Facebook page ("Cabinet de kinésithérapie et de rééducation fonctionnelle") without a URL; not verifiable.
 - `instagram_url`: blank — brief mentions Instagram without handle/link; not verifiable.
 - `linkedin_url`: blank — not found anywhere.
-- `phone_whatsapp`: blank — no public `wa.me` / `api.whatsapp.com` link published; the site's WhatsApp button uses the public landline/mobile number listed in the brief (+213 549 81 66 33) purely as a click-to-chat convenience.
+- `phone_whatsapp`: **+213 549 81 66 33** — primary phone number published by the client in `PROJECT_BRIEF.md`; a second public number is +213 665 02 34 41. No `wa.me` / `api.whatsapp.com` link was published; the site's WhatsApp button uses this public number purely as a click-to-chat convenience (messages prepared by the booking form are opened in the visitor's own WhatsApp).
